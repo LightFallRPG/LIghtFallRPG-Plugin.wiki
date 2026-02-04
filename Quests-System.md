@@ -17,7 +17,7 @@ Quests guide players through LightfallRPG's systems.
 
 /quests
 
-# =========================================================
+`# =========================================================
 # LightfallRPG — QUEST TEMPLATE (FULLY COMMENTED)
 # =========================================================
 # This file defines ALL quests for the server.
@@ -154,3 +154,4 @@ quests:
       # -----------------------------------------
       - type: command
         command: "give %player% minecraft:netherite_ingot 1"
+`
